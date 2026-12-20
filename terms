@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions — VidyaHQ</title>
+  <meta name="description" content="Terms and Conditions for VidyaHQ: Malayalam AI Courses (com.vidyahq.mobile)." />
+  <style>
+    :root {
+      --bg: #080616;
+      --surface: #14102b;
+      --border: #26204b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --heading: #ffffff;
+      --accent: #dd6b20;
+      --accent-soft: #f6ad55;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: linear-gradient(180deg, #181140 0%, var(--bg) 320px);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--heading);
+      text-decoration: none;
+      letter-spacing: -0.3px;
+    }
+    .brand span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      margin-left: 16px;
+    }
+    nav a.active, nav a:hover { color: var(--heading); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      color: var(--heading);
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    .meta strong { color: var(--text); }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      color: var(--accent-soft);
+    }
+    p, li { color: var(--text); font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    a { color: var(--accent-soft); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 22px 16px; }
+      h1 { font-size: 24px; }
+      nav a { margin-left: 0; margin-right: 14px; }
+    }
+    @media print {
+      body { background: #fff; color: #111; }
+      .card { background: #fff; border: 1px solid #ccc; }
+      h1, h2, .brand, p, li, .meta strong { color: #111; }
+      nav, footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">Vidya<span>HQ</span></a>
+      <nav>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html" class="active">Terms &amp; Conditions</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <h1>Terms &amp; Conditions</h1>
+      <div class="meta">
+        <strong>Effective Date:</strong> December 20, 2026 &nbsp;|&nbsp;
+        <strong>Last Updated:</strong> December 20, 2026<br />
+        <strong>Application:</strong> VidyaHQ: Malayalam AI Courses (<code>com.vidyahq.mobile</code>)<br />
+        <strong>Developer / Publisher:</strong> VidyaHQ Team &nbsp;|&nbsp;
+        <strong>Support:</strong> <a href="mailto:support@vidyahq.in">support@vidyahq.in</a>
+      </div>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By downloading, installing, accessing, or using VidyaHQ (&ldquo;the App&rdquo;), you agree to be bound by these Terms &amp; Conditions and our <a href="privacy-policy.html">Privacy Policy</a>. If you do not agree with these terms, please do not use the App.
+      </p>
+
+      <h2>2. Eligibility</h2>
+      <p>
+        You must be at least 13 years old to use VidyaHQ. If you are under 18, you confirm that you have permission from a parent or legal guardian to use the App.
+      </p>
+
+      <h2>3. Use of the App &amp; Acceptable Conduct</h2>
+      <p>VidyaHQ grants you a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial educational purposes. You agree not to:</p>
+      <ul>
+        <li>Copy, redistribute, resell, or publicly broadcast content from the App without authorization.</li>
+        <li>Attempt to reverse-engineer, bypass security controls, or interfere with the App&rsquo;s servers or APIs.</li>
+        <li>Upload unlawful, infringing, defamatory, or harmful media through any upload feature.</li>
+      </ul>
+
+      <h2>4. Educational Content Disclaimer</h2>
+      <p>
+        All videos, explainers, notes, and quiz content in VidyaHQ are provided strictly for general educational and informational purposes. Any medical, pharmacological, health, or business-related explainer content does <strong>not</strong> constitute professional medical, legal, or financial advice. Always consult a qualified professional before acting on such information.
+      </p>
+
+      <h2>5. Pricing &amp; In-App Purchases</h2>
+      <p>
+        This release of VidyaHQ is free to use and does not process in-app purchases or auto-renewing subscriptions. If optional paid features or subscriptions are introduced in future releases, clear pricing and billing terms will be presented prior to any purchase and processed exclusively through Google Play In-App Billing.
+      </p>
+
+      <h2>6. Intellectual Property</h2>
+      <p>
+        All original app design, trademarks, logos, software code, and proprietary educational materials belong to VidyaHQ or their respective licensors and are protected by applicable intellectual property laws.
+      </p>
+
+      <h2>7. User-Uploaded Content</h2>
+      <p>
+        If you upload videos or thumbnails using the App, you represent that you own or hold the necessary rights and permissions to share that content. You retain ownership of your uploads and grant VidyaHQ a limited license to host, display, and stream them inside the App.
+      </p>
+
+      <h2>8. Account Termination &amp; Deletion</h2>
+      <p>
+        You may stop using the App and delete your account and personal data at any time via <strong>Profile &rarr; Delete Account &amp; Data</strong>, or by emailing <a href="mailto:privacy@vidyahq.in">privacy@vidyahq.in</a>. We reserve the right to suspend or terminate access if these Terms are violated.
+      </p>
+
+      <h2>9. Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by law, VidyaHQ is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo; without warranties of any kind. We are not liable for any indirect, incidental, or consequential damages arising from your use of or inability to use the App.
+      </p>
+
+      <h2>10. Changes to These Terms</h2>
+      <p>
+        We may update these Terms &amp; Conditions from time to time. Continued use of the App after updated terms are posted constitutes your acceptance of the revised terms.
+      </p>
+
+      <h2>11. Contact Us</h2>
+      <p>
+        If you have questions about these Terms &amp; Conditions, please contact:<br />
+        Email: <a href="mailto:support@vidyahq.in">support@vidyahq.in</a><br />
+        Privacy inquiries: <a href="mailto:privacy@vidyahq.in">privacy@vidyahq.in</a><br />
+        Website: <a href="https://vidyahq.in">https://vidyahq.in</a>
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 VidyaHQ. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
