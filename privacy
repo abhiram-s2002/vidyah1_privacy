@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VidyaHQ</title>
+  <meta name="description" content="Privacy Policy for VidyaHQ: Malayalam AI Courses (com.vidyahq.mobile)." />
+  <style>
+    :root {
+      --bg: #080616;
+      --surface: #14102b;
+      --border: #26204b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --heading: #ffffff;
+      --accent: #dd6b20;
+      --accent-soft: #f6ad55;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: linear-gradient(180deg, #181140 0%, var(--bg) 320px);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--heading);
+      text-decoration: none;
+      letter-spacing: -0.3px;
+    }
+    .brand span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      margin-left: 16px;
+    }
+    nav a.active, nav a:hover { color: var(--heading); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      color: var(--heading);
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    .meta strong { color: var(--text); }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      color: var(--accent-soft);
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 15px;
+      color: var(--heading);
+    }
+    p, li { color: var(--text); font-size: 15px; }
+    ul, ol { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--heading);
+      font-weight: 700;
+    }
+    a { color: var(--accent-soft); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 22px 16px; }
+      h1 { font-size: 24px; }
+      nav a { margin-left: 0; margin-right: 14px; }
+    }
+    @media print {
+      body { background: #fff; color: #111; }
+      .card { background: #fff; border: 1px solid #ccc; }
+      h1, h2, h3, .brand, th, td, p, li, .meta strong { color: #111; }
+      nav, footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">Vidya<span>HQ</span></a>
+      <nav>
+        <a href="privacy-policy.html" class="active">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <h1>Privacy Policy for VidyaHQ</h1>
+      <div class="meta">
+        <strong>Effective Date:</strong> December 20, 2026 &nbsp;|&nbsp;
+        <strong>Last Updated:</strong> December 20, 2026<br />
+        <strong>Application:</strong> VidyaHQ: Malayalam AI Courses (<code>com.vidyahq.mobile</code>)<br />
+        <strong>Developer / Publisher:</strong> VidyaHQ Team &nbsp;|&nbsp;
+        <strong>Contact:</strong> <a href="mailto:privacy@vidyahq.in">privacy@vidyahq.in</a>
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>
+        VidyaHQ (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) provides an educational video and practical explainer mobile application. This Privacy Policy explains what information we collect, how we use it, and the choices you have regarding your data when using our app.
+      </p>
+
+      <h2>2. Information We Collect</h2>
+      <p>We collect minimal information necessary to deliver and improve our educational services:</p>
+      <h3>A. Information You Provide</h3>
+      <ul>
+        <li><strong>Account &amp; Profile Data:</strong> Phone number (for identification and account access) and display name.</li>
+        <li><strong>Selected Media (Optional):</strong> Videos or thumbnail images you explicitly choose from your device library when uploading lessons or reels.</li>
+        <li><strong>Support Communications:</strong> Inquiries, feedback, and messages sent to our support team.</li>
+      </ul>
+      <h3>B. Information Collected Automatically</h3>
+      <ul>
+        <li><strong>App Activity &amp; Progress:</strong> Course progression, completed lessons, earned certificates, saved videos, quiz streaks, and playback position (so you can resume where you left off).</li>
+        <li><strong>Device &amp; Technical Information:</strong> Device model, Android OS version, network state, and crash diagnostics used to resolve playback issues and maintain stability.</li>
+      </ul>
+
+      <h2>3. Permissions Requested &amp; Justifications</h2>
+      <p>In compliance with Google Play Developer Program Policies, the app requests permissions strictly for core user-facing functionality:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Android Technical Name</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Network Access</strong></td>
+              <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+              <td>Loads video content and thumbnails, syncs progress with our backend, and checks connectivity.</td>
+            </tr>
+            <tr>
+              <td><strong>Photos &amp; Videos (Optional)</strong></td>
+              <td>Android Photo Picker / <code>expo-image-picker</code></td>
+              <td>Lets users pick videos and cover images from their library when uploading lessons or reels.</td>
+            </tr>
+            <tr>
+              <td><strong>Foreground Service &amp; Audio</strong></td>
+              <td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>MODIFY_AUDIO_SETTINGS</code></td>
+              <td>Supports uninterrupted media playback, background listening, and audio focus routing.</td>
+            </tr>
+            <tr>
+              <td><strong>Notifications</strong></td>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Displays media playback controls and learning progress updates.</td>
+            </tr>
+            <tr>
+              <td><strong>Vibrate</strong></td>
+              <td><code>VIBRATE</code></td>
+              <td>Provides subtle haptic feedback for quiz actions, bookmarking, and player controls.</td>
+            </tr>
+            <tr>
+              <td><strong>Wake Lock</strong></td>
+              <td><code>WAKE_LOCK</code></td>
+              <td>Prevents the screen from sleeping during active video playback.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>4. How We Use Your Information</h2>
+      <ul>
+        <li>To deliver course feeds, reels, quizzes, and resume-playback functionality.</li>
+        <li>To stream and store video content efficiently using Cloudflare infrastructure.</li>
+        <li>To save learning progress and certificates securely in Supabase.</li>
+        <li>To detect, prevent, and fix technical issues or misuse of the service.</li>
+      </ul>
+
+      <h2>5. Data Sharing &amp; Third-Party Processors</h2>
+      <p>We do <strong>not</strong> sell, rent, or trade your personal data. We share data only with essential infrastructure providers under data-protection agreements:</p>
+      <ul>
+        <li><strong>Cloudflare Inc.:</strong> Video delivery (CDN) and object storage (R2).</li>
+        <li><strong>Supabase Inc.:</strong> Secure PostgreSQL cloud database and authentication.</li>
+      </ul>
+      <p>This release of VidyaHQ is free to use and does not collect payment details or process in-app purchases.</p>
+
+      <h2 id="account-deletion">6. Data Retention &amp; Account Deletion</h2>
+      <h3>In-App Account Deletion</h3>
+      <p>You can permanently delete your account and associated data directly in the app:</p>
+      <ol>
+        <li>Open VidyaHQ and go to the <strong>Profile</strong> tab.</li>
+        <li>Scroll down and tap <strong>&ldquo;Delete Account &amp; Data&rdquo;</strong>.</li>
+        <li>Confirm the deletion prompt.</li>
+      </ol>
+      <p>All profile records, watch history, saved videos, and certificate entries are permanently erased from both your device and our cloud databases.</p>
+      <h3>Email Deletion Request</h3>
+      <p>
+        If you uninstalled the app or prefer email, send a request to <a href="mailto:privacy@vidyahq.in">privacy@vidyahq.in</a> with the subject <em>&ldquo;Account Deletion Request&rdquo;</em> and your registered phone number. Requests are processed within 48 hours.
+      </p>
+
+      <h2>7. Data Security</h2>
+      <p>We use industry-standard TLS/HTTPS encryption in transit for all communications between the VidyaHQ app and our cloud servers.</p>
+
+      <h2>8. Children&rsquo;s Privacy</h2>
+      <p>VidyaHQ is intended for users aged 13 and older. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please contact us so we can promptly delete it.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy periodically. Any changes will be posted on this page with an updated &ldquo;Last Updated&rdquo; date.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>
+        <strong>VidyaHQ Privacy Officer</strong><br />
+        Email: <a href="mailto:privacy@vidyahq.in">privacy@vidyahq.in</a><br />
+        Website: <a href="https://vidyahq.in">https://vidyahq.in</a>
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 VidyaHQ. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
